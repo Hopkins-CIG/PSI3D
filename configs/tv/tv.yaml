@@ -1,0 +1,3 @@
+use_tv: off
+lambda_tv_z: 0.1
+tv_z_iters: 30

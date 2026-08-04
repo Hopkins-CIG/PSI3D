@@ -1,0 +1,30 @@
+name: psi3d_batch
+batch_size: 32
+mode: edm
+num_iters: 100
+num_burn_in_iters: 60
+rho: 5
+rho_decay_rate: 0.93
+rho_min: 0.3
+num_samples_per_run: 20
+common_kwargs:
+  num_steps: 100
+  sigma_min: 0.002
+  sigma_max: 80
+  alpha: 1
+  S_churn: 0
+  S_min: 0
+  S_max: !!float .inf
+  S_noise: 1
+edm_kwargs:
+  solver: heun
+  discretization: edm
+  schedule: linear
+  scaling: none
+  rho: 7
+l_rho_start: 5
+l_rho_min: 3.0
+l_rho_exp: 0.99
+tv_rho_start: 5
+tv_rho_min: 2.0
+tv_rho_exp: 0.99

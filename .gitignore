@@ -1,0 +1,4 @@
+taming/
+results*
+**/__pycache__/
+slurm*

@@ -1,0 +1,8 @@
+operator:
+  name: oct_super_resolution
+  channels: 1
+  img_dim: 1024
+  ratio: 4
+noise:
+  name: no_noise
+  sigma: 0.0005

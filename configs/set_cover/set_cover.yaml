@@ -1,0 +1,6 @@
+enabled: false
+num_batches: 6
+batch_size: 32
+total_slices: 128
+min_coverage: 2
+seed: null
